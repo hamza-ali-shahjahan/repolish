@@ -54,7 +54,21 @@ transient failure of the upstream source should **keep the last good output**, n
 break the build. **Why it matters:** discoverability tooling shouldn't be able to take
 down a deploy. A polish/launch helper should degrade quietly, not loudly.
 
-### 5. Website AEO is adjacent, not in scope (boundary note)
+### 5. A release is discovery; an announcement is reach — wire them together
+Publishing a GitHub Release (or a changelog) reaches only the people who go looking;
+everyone already watching the repo hears nothing until you post an **Announcement**
+(GitHub Discussions → Announcements). Shipping the notes without the announcement is the
+most common launch miss — the update is technically public but effectively silent.
+**Why it matters:** a repo that ships steadily but never announces looks dead from the
+outside while it's actually alive — reach doesn't happen for free. Treat the two as one
+step: every user-facing release drafts and publishes a matching announcement in a
+reader-facing voice, and re-checks the pinned welcome/README so its counts and
+positioning aren't stale (a pinned post with the wrong numbers is the first thing a
+visitor reads). **Repolish angle (idea, not built):** in the polish report, flag a repo
+whose latest release/changelog has no matching announcement, and a pinned/README post
+whose hand-typed counts have drifted from the tree.
+
+### 6. Website AEO is adjacent, not in scope (boundary note)
 The broader answer-engine checklist — `llms.txt`, an AI-bot-friendly `robots.txt`,
 sitemap, canonical tags, FAQPage/Breadcrumb JSON-LD, one `<h1>`, internal links — lives
 at the **product website** layer, not the code-repo README that repolish polishes, and
