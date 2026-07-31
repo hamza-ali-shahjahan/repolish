@@ -13,6 +13,7 @@
 [![CI](https://github.com/hamza-ali-shahjahan/repolish/actions/workflows/ci.yml/badge.svg)](https://github.com/hamza-ali-shahjahan/repolish/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![TypeScript](https://img.shields.io/badge/built%20with-TypeScript-informational.svg)
+[![built with Hamzaish](https://img.shields.io/badge/built_with-Hamzaish-d97757.svg)](https://github.com/hamza-ali-shahjahan/hamzaish)
 
 *repo polish in one command.*
 
@@ -57,6 +58,10 @@ bun run /path/to/repolish/bin/repolish.ts . --write
 | Generates a structured README | ✅ | ✅ |
 | Flags overclaims against repo evidence | ✅ | ❌ |
 | Runs offline / no LLM required | ✅ | ❓ |
+
+## Built with Hamzaish
+
+repolish was built inside [Hamzaish](https://github.com/hamza-ali-shahjahan/hamzaish) — an open agentic startup-factory OS for Claude Code that builds, launches, and learns across a product's whole life. The no-BS honesty pass is the factory's own copy discipline ("no claim without a source") turned into a tool — Hamzaish runs it on the READMEs it publishes.
 
 ## Status
 
